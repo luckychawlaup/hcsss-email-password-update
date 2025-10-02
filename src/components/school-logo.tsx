@@ -1,19 +1,21 @@
-import type { SVGProps } from 'react';
+"use client";
 
-export function SchoolLogo(props: SVGProps<SVGSVGElement>) {
+import Image from "next/image";
+import type { ComponentProps } from "react";
+import { cn } from "@/lib/utils";
+
+export function SchoolLogo({
+  className,
+  ...props
+}: Omit<ComponentProps<typeof Image>, "src" | "alt">) {
   return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.5"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+    <Image
+      src="/hcsss.png"
+      alt="Hilton Convent School Logo"
+      width={64}
+      height={64}
+      className={cn("mx-auto", className)}
       {...props}
-    >
-      <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-      <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
-    </svg>
+    />
   );
 }

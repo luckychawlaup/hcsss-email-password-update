@@ -61,27 +61,27 @@ export default function ForgotPasswordPage() {
       <div className="w-full max-w-md space-y-6">
         <div className="text-center space-y-4">
           <div className="mx-auto">
-             <SchoolLogo className="h-16 w-16 text-primary mx-auto" />
+             <SchoolLogo className="h-16 w-16" />
           </div>
-          <h1 className="text-3xl text-primary">Hilton Convent School</h1>
-          <p className="text-muted-foreground">
+          <h1 className="text-3xl text-red-600">Hilton Convent School</h1>
+          <p className="text-gray-500">
             {submitted ? "Check your email" : "Reset Your Password"}
           </p>
         </div>
         
         <div>
           {submitted ? (
-            <Alert className="border-green-500 bg-green-50 text-green-800 dark:bg-green-950 dark:text-green-300 dark:border-green-800">
-              <MailCheck className="h-4 w-4 !text-green-600 dark:!text-green-400" />
-              <AlertTitle className="text-green-800 dark:text-green-300">Email Sent!</AlertTitle>
-              <AlertDescription className="text-green-700 dark:text-green-400">
+            <Alert className="border-green-500 bg-green-50 text-green-800">
+              <MailCheck className="h-4 w-4 !text-green-600" />
+              <AlertTitle className="text-green-800">Email Sent!</AlertTitle>
+              <AlertDescription className="text-green-700">
                 A password reset link has been sent to the email address you provided. Please check your inbox and spam folder.
               </AlertDescription>
             </Alert>
           ) : (
             <Form {...form}>
               <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                <p className="text-sm text-muted-foreground text-center">
+                <p className="text-sm text-gray-500 text-center">
                   Enter your email address below and we'll send you a link to reset your password.
                 </p>
                 <FormField
@@ -91,7 +91,7 @@ export default function ForgotPasswordPage() {
                     <FormItem>
                       <FormLabel>Email Address</FormLabel>
                       <div className="relative">
-                        <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+                        <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
                         <FormControl>
                           <Input placeholder="you@example.com" {...field} className="pl-10" />
                         </FormControl>

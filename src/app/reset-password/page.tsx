@@ -94,8 +94,8 @@ export default function ResetPasswordPage() {
       case 'checking':
         return (
           <div className="flex flex-col items-center justify-center space-y-4 py-8">
-            <Loader2 className="h-8 w-8 animate-spin text-primary" />
-            <p className="text-muted-foreground">Verifying reset link...</p>
+            <Loader2 className="h-8 w-8 animate-spin text-red-600" />
+            <p className="text-gray-500">Verifying reset link...</p>
           </div>
         );
       case 'invalid':
@@ -114,10 +114,10 @@ export default function ResetPasswordPage() {
       case 'valid':
         if (submitted) {
           return (
-            <Alert className="border-green-500 bg-green-50 text-green-800 dark:bg-green-950 dark:text-green-300 dark:border-green-800">
-              <CheckCircle className="h-4 w-4 !text-green-600 dark:!text-green-400" />
-              <AlertTitle className="text-green-800 dark:text-green-300">Password Updated!</AlertTitle>
-              <AlertDescription className="text-green-700 dark:text-green-400">Your password has been changed successfully.</AlertDescription>
+            <Alert className="border-green-500 bg-green-50 text-green-800">
+              <CheckCircle className="h-4 w-4 !text-green-600" />
+              <AlertTitle className="text-green-800">Password Updated!</AlertTitle>
+              <AlertDescription className="text-green-700">Your password has been changed successfully.</AlertDescription>
             </Alert>
           );
         }
@@ -131,7 +131,7 @@ export default function ResetPasswordPage() {
                             <FormItem>
                                 <FormLabel>New Password</FormLabel>
                                 <div className="relative">
-                                    <KeyRound className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+                                    <KeyRound className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
                                     <FormControl>
                                         <Input type="password" placeholder="••••••••" {...field} className="pl-10" />
                                     </FormControl>
@@ -147,7 +147,7 @@ export default function ResetPasswordPage() {
                             <FormItem>
                                 <FormLabel>Confirm New Password</FormLabel>
                                 <div className="relative">
-                                    <KeyRound className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+                                    <KeyRound className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
                                     <FormControl>
                                         <Input type="password" placeholder="••••••••" {...field} className="pl-10" />
                                     </FormControl>
@@ -178,10 +178,10 @@ export default function ResetPasswordPage() {
       <div className="w-full max-w-md space-y-6">
         <div className="text-center space-y-4">
           <div className="mx-auto">
-            <SchoolLogo className="h-16 w-16 text-primary mx-auto" />
+            <SchoolLogo className="h-16 w-16" />
           </div>
-          <h1 className="text-3xl text-primary">Hilton Convent School</h1>
-          <p className="text-muted-foreground">Set a new password for your account</p>
+          <h1 className="text-3xl text-red-600">Hilton Convent School</h1>
+          <p className="text-gray-500">Set a new password for your account</p>
         </div>
         <div>{renderContent()}</div>
       </div>
