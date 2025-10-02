@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -63,7 +64,7 @@ export default function ForgotPasswordPage() {
           <div className="mx-auto">
              <SchoolLogo className="h-16 w-16" />
           </div>
-          <h1 className="text-3xl text-red-600">Hilton Convent School</h1>
+          <h1 className="text-3xl text-red-600">HCSSS</h1>
           <p className="text-gray-500">
             {submitted ? "Check your email" : "Reset Your Password"}
           </p>

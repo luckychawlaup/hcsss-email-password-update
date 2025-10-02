@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState, useEffect } from "react";
@@ -180,7 +181,7 @@ export default function ResetPasswordPage() {
           <div className="mx-auto">
             <SchoolLogo className="h-16 w-16" />
           </div>
-          <h1 className="text-3xl text-red-600">Hilton Convent School</h1>
+          <h1 className="text-3xl text-red-600">HCSSS</h1>
           <p className="text-gray-500">Set a new password for your account</p>
         </div>
         <div>{renderContent()}</div>

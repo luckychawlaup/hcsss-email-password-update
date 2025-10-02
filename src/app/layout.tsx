@@ -1,3 +1,4 @@
+
 import type { Metadata } from 'next';
 import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
@@ -11,8 +12,8 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'Hilton Convent School Password Reset',
-  description: 'Reset your password for Hilton Convent School',
+  title: 'HCSSS Password Reset',
+  description: 'Reset your password for HCSSS',
 };
 
 export default function RootLayout({
