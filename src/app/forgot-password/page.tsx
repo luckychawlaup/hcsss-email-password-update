@@ -16,7 +16,6 @@ import {
   FormMessage,
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { supabase } from "@/lib/supabase/client";
 import { SchoolLogo } from "@/components/school-logo";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
@@ -58,17 +57,18 @@ export default function ForgotPasswordPage() {
 
   return (
     <main className="flex min-h-screen w-full flex-col items-center justify-center bg-background p-4">
-      <Card className="w-full max-w-md shadow-xl rounded-xl">
-        <CardHeader className="text-center">
-          <div className="mx-auto mb-4">
-             <SchoolLogo className="h-16 w-16 text-primary" />
+      <div className="w-full max-w-md space-y-6">
+        <div className="text-center space-y-4">
+          <div className="mx-auto">
+             <SchoolLogo className="h-16 w-16 text-primary mx-auto" />
           </div>
-          <CardTitle className="font-headline text-3xl text-primary">Hilton Convent School</CardTitle>
-          <CardDescription className="pt-2">
+          <h1 className="font-headline text-3xl text-primary">Hilton Convent School</h1>
+          <p className="text-muted-foreground">
             {submitted ? "Check your email" : "Reset Your Password"}
-          </CardDescription>
-        </CardHeader>
-        <CardContent>
+          </p>
+        </div>
+        
+        <div>
           {submitted ? (
             <Alert className="border-green-500 bg-green-50 text-green-800 dark:bg-green-950 dark:text-green-300 dark:border-green-800">
               <MailCheck className="h-4 w-4 !text-green-600 dark:!text-green-400" />
@@ -106,15 +106,15 @@ export default function ForgotPasswordPage() {
                   </Alert>
                 )}
                 
-                <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90 focus-visible:ring-accent" disabled={loading}>
+                <Button type="submit" className="w-full" disabled={loading}>
                   {loading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
                   Send Password Reset Link
                 </Button>
               </form>
             </Form>
           )}
-        </CardContent>
-      </Card>
+        </div>
+      </div>
     </main>
   );
 }

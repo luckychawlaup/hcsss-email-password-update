@@ -17,7 +17,6 @@ import {
   FormMessage,
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { supabase } from "@/lib/supabase/client";
 import { SchoolLogo } from "@/components/school-logo";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
@@ -164,7 +163,7 @@ export default function ResetPasswordPage() {
                           <AlertDescription>{error}</AlertDescription>
                         </Alert>
                     )}
-                    <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90 focus-visible:ring-accent" disabled={loading}>
+                    <Button type="submit" className="w-full" disabled={loading}>
                         {loading && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
                         Update Password
                     </Button>
@@ -176,16 +175,16 @@ export default function ResetPasswordPage() {
 
   return (
     <main className="flex min-h-screen w-full flex-col items-center justify-center bg-background p-4">
-      <Card className="w-full max-w-md shadow-xl rounded-xl">
-        <CardHeader className="text-center">
-          <div className="mx-auto mb-4">
-            <SchoolLogo className="h-16 w-16 text-primary" />
+      <div className="w-full max-w-md space-y-6">
+        <div className="text-center space-y-4">
+          <div className="mx-auto">
+            <SchoolLogo className="h-16 w-16 text-primary mx-auto" />
           </div>
-          <CardTitle className="font-headline text-3xl text-primary">Hilton Convent School</CardTitle>
-          <CardDescription className="pt-2">Set a new password for your account</CardDescription>
-        </CardHeader>
-        <CardContent>{renderContent()}</CardContent>
-      </Card>
+          <h1 className="font-headline text-3xl text-primary">Hilton Convent School</h1>
+          <p className="text-muted-foreground">Set a new password for your account</p>
+        </div>
+        <div>{renderContent()}</div>
+      </div>
     </main>
   );
 }
