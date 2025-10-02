@@ -174,13 +174,13 @@ export default function ResetPasswordPage() {
   }
 
   return (
-    <main className="flex min-h-screen w-full flex-col items-center justify-center bg-background p-4">
+    <main className="flex min-h-screen w-full flex-col items-center justify-center bg-white p-4">
       <div className="w-full max-w-md space-y-6">
         <div className="text-center space-y-4">
           <div className="mx-auto">
             <SchoolLogo className="h-16 w-16 text-primary mx-auto" />
           </div>
-          <h1 className="font-headline text-3xl text-primary">Hilton Convent School</h1>
+          <h1 className="text-3xl text-primary">Hilton Convent School</h1>
           <p className="text-muted-foreground">Set a new password for your account</p>
         </div>
         <div>{renderContent()}</div>

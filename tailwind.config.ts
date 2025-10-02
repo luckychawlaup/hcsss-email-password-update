@@ -10,8 +10,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['"PT Sans"', 'sans-serif'],
-        headline: ['Literata', 'serif'],
+        sans: ['Poppins', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
